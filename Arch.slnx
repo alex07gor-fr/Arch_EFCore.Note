@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Arch.ConsoleApp\Arch.ConsoleApp.csproj" />
+  <Project Path="Arch.EFCore/Arch.EFCore.csproj" />
+  <Project Path="CrudTests/CrudTests.csproj" Id="4a02f8ba-802d-4d2c-ba3e-2842093a9097" />
+</Solution>
